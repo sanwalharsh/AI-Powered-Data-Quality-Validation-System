@@ -1,9 +1,0 @@
-flask
-pandas
-numpy
-matplotlib
-reportlab
-werkzeug
-openai
-gunicorn
-openpyxl
